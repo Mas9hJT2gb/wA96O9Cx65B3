@@ -343,11 +343,9 @@
         },
         "B_ligerent": {
             "tags": [
-                "isHost",
-                "isVol"
+                "isDonator"
             ],
-            "contributor": 1,
-            "supporter": 2
+            "contributor": 1
         },
         "MargorpeR": {
             "tags": [
