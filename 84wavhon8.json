@@ -103,6 +103,13 @@
         ]
     },
     "users": {
+        "Grace_GG": {
+            "tags": [
+                "isHost",
+                "isVol"
+            ],
+            "contributor": 1
+        },
         "Anat the Mage": {
             "tags": [
                 "isDonator"
